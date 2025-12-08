@@ -13,8 +13,9 @@ export function About() {
             <div className="w-64 h-64 md:w-80 md:h-80 mx-auto bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl p-1">
               <div className="w-full h-full bg-[#1a1a1a] rounded-2xl flex items-center justify-center">
                 <div className="text-center">
-                  <div className="text-6xl mb-2">👨‍💻</div>
-                  <p className="text-[#a1a1aa] text-sm font-mono">Your Photo</p>
+                  <img src="/Passport.png" alt="Marko Fejzo" className="w-full h-full object-cover rounded-2xl" />
+                  {/* <div className="text-6xl mb-2">👨‍💻</div>
+                  <p className="text-[#a1a1aa] text-sm font-mono">Your Photo</p> */}
                 </div>
               </div>
             </div>
